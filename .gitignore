@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+android/.gradle/
+android/**/build/
+ios/Pods/
+.packages
+apk_exports/
+*.jks
+*.keystore
+key.properties
